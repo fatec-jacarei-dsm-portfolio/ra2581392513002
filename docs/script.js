@@ -10,7 +10,6 @@ class Portfolio {
         this.setupSmoothScrolling();
         this.setupNavbarEffects();
         this.setupTechProgressAnimation();
-        this.setupProjectHoverEffects();
         this.setupTypingEffect();
         this.createBackgroundParticles();
         this.optimizePerformance();
@@ -133,47 +132,6 @@ class Portfolio {
         techBars.forEach(bar => {
             progressObserver.observe(bar);
         });
-    }
-
-    setupProjectHoverEffects() {
-        const projectCards = document.querySelectorAll('.project-card');
-        
-        projectCards.forEach(card => {
-            card.addEventListener('mouseenter', () => {
-                this.addParallaxEffect(card);
-            });
-
-            card.addEventListener('mousemove', (e) => {
-                this.handleMouseMove(e, card);
-            });
-
-            card.addEventListener('mouseleave', () => {
-                this.resetCardTransform(card);
-            });
-        });
-    }
-
-    addParallaxEffect(card) {
-        card.style.transition = 'transform 0.1s ease-out';
-    }
-
-    handleMouseMove(e, card) {
-        const rect = card.getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        
-        const centerX = rect.width / 2;
-        const centerY = rect.height / 2;
-        
-        const rotateX = (y - centerY) / 10;
-        const rotateY = (centerX - x) / 10;
-        
-        card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) translateZ(10px)`;
-    }
-
-    resetCardTransform(card) {
-        card.style.transition = 'transform 0.3s ease-out';
-        card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) translateZ(0px)';
     }
 
     setupTypingEffect() {

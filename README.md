@@ -1,10 +1,10 @@
-# ra2581392513002
+﻿# ra2581392513002
 Repositório do aluno CAIO ARAUJO.
 
 # Portfolio de projetos Fatec Jacareí
 ### Aluno: Caio Araujo
 ### Curso: Desenvolvimento de Software Multiplataforma
-### Turma: 2o Semestre de 2025
+### Turma: 1º Semestre de 2025
 
 ---
 
@@ -13,3 +13,4 @@ Repositório do aluno CAIO ARAUJO.
 🎤 [Pitch de Apresentação 2DSM (vídeo)](https://youtu.be/sGjIR3JcGXs)
 🎤 [Pitch de Apresentação 4DSM (vídeo)](https://youtu.be/wazGXCG0MFo)
  
+
